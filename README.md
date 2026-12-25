@@ -1,6 +1,6 @@
 # MCP Server Starter
 
-![AI apps on one side, your files on the other, and one plug between them](docs/cover.jpg)
+![AI apps go through one server, which checks whether a file is allowed](docs/cover.jpg)
 
 MCP (Model Context Protocol) is a shared way for AI apps to use your tools. Write one server and every app that speaks MCP can use it.
 
