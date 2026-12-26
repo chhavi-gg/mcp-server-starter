@@ -4,6 +4,14 @@
 
 MCP (Model Context Protocol) is a shared way for AI apps to use your tools. Write one server and every app that speaks MCP can use it.
 
+| Before you start | |
+| --- | --- |
+| **Who it's for** | People who want an AI app to use their own files or tools |
+| **Know first** | Simple Python, and an AI app that supports MCP |
+| **Why it matters** | Without a shared way to connect, every tool has to be wired to every app separately |
+| **At the end** | A small server that lets an AI app read a folder of notes safely |
+| **Time and cost** | About 1 hour, free |
+
 This one lets an AI app read a folder of notes. It is one Python file with nothing to install.
 
 ## Try it
@@ -40,6 +48,20 @@ tool(read_note, "Read one note.", name="File name, such as python.md"),
 ```
 
 The protocol part below it can stay as it is.
+
+## Three ideas to try
+
+- **Easy:** Point it at a folder of your own notes.
+- **Medium:** Add a tool that searches the notes by date.
+- **Harder:** Connect it to something your team uses, read only, and write down exactly what it can and can't see.
+
+## Where this is used at work
+
+Teams use servers like this to let AI apps reach calendars, tickets and databases without opening everything.
+
+## Next step
+
+Read about the risks in the [Prompt Injection Lab](https://chhavi-gg.github.io/prompt-injection-lab/) before you share it, or see the whole route in [the AI path](https://github.com/chhavi-gg/agentic-ai-learning-path).
 
 ## Which version of MCP?
 
